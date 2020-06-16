@@ -4,4 +4,4 @@ WebBashはブラウザ上でシェルスクリプトを動かすことのでき�
 
 ![](https://blog.chomama.jp/wp-content/uploads/2020/06/webbashicon-2.png)
 
-このページではREADME.mdでは網羅していない詳細な使用方法や開発方法を解説します．
+このwikiではREADME.mdでは網羅していない詳細な使用方法や開発方法を解説します．
